@@ -128,7 +128,7 @@ public class StepDefinitionExcelData {
 //		VehicleScreenDetailExcelSheetParamterization VehicleScreenTest = PageFactory.initElements(driver, VehicleScreenDetailExcelSheetParamterization.class);
 //		 VehicleScreenTest.ExcelSheet1();
 //		driver.close();
-		ReadExcelData reader = new ReadExcelData("src\\main\\java\\co\\ExcelDataPackage\\SeleniumQBEValues.xlsx");
+		ReadExcelData reader = new ReadExcelData("src/main/java/co/ExcelDataPackage/SeleniumQBEValues.xlsx");
 		int rowCount = reader.getRowCount("DataValues");
 	 
 		for (int rowNum = 2;rowNum <= rowCount; rowNum++) {

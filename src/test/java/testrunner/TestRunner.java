@@ -13,7 +13,7 @@ import io.cucumber.junit.CucumberOptions;
 @RunWith(Cucumber.class)
 @CucumberOptions(
 		plugin = { "pretty", "html:target/cucumber-html-report"},
-		features ="src\\main\\java\\Features\\test.feature",
+		features ="src/main/java/Features/test.feature",
         glue = {"stepDefinitions"},
         tags = {"@MainUITests"},
         dryRun = false,
