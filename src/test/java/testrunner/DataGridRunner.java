@@ -13,7 +13,7 @@ import io.cucumber.junit.CucumberOptions;
 @RunWith(Cucumber.class)
 @CucumberOptions(
 		plugin = { "pretty", "html:target/cucumber-html-report"},
-		features ="src\\main\\java\\Features\\DataGrid.feature",
+		features ="src/main/java/Features/DataGrid.feature",
         glue = {"stepDefinitions"},
         tags = {"@FireFoxBrowserDatagridTest"},
         dryRun = false,
